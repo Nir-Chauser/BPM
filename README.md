@@ -1,5 +1,3 @@
-# TODO: Review this README before publishing
-
 # BPM Hospital Admission Planning
 
 This repository contains Python and Jupyter notebook work for a BPM-focused hospital admission planning and simulation project. It includes planners, simulation support code, and exploratory notebooks used to evaluate scheduling and resource allocation behavior.
